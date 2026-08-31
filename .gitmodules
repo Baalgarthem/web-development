@@ -1,3 +1,7 @@
 [submodule "web-userscripts"]
     path = web-userscripts
     url = git@github.com:Baalgarthem/web-userscripts.git
+
+[submodule "web-pages"]
+	path = web-pages
+	url = git@github.com:Baalgarthem/web-pages.git
